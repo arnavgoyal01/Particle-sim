@@ -51,9 +51,9 @@ int main(void) {
 void InitParticles() {
   SetRandomSeed(time(NULL));
 
-  float radius;
+  float radius = GetRandomValue(10, 15);
   for (int i = 0; i < NUM_PARTICLES; i++) {
-    radius = GetRandomValue(10, 15);
+    // radius = GetRandomValue(10, 15);
     auto &p = particles[i];
     p.x = GetRandomValue(radius, WIDTH - radius);
     p.y = GetRandomValue(radius, HEIGHT - radius);
